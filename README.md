@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2026.10` (2026-10-30)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 57,372 · **Forks**: 11,827 · **Open issues**: 5,688 · **Contributors**: 345
+- **Stars**: 57,404 · **Forks**: 11,830 · **Open issues**: 5,688 · **Contributors**: 345
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 6885 · **Open PRs**: 7 · **Closed issues**: 5668 · **Open issues**: 20 · **Commits**: 33481
+- **Releases**: 119 · **Merged PRs**: 6891 · **Open PRs**: 9 · **Closed issues**: 5668 · **Open issues**: 20 · **Commits**: 33498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 41 | 3 | 10 | 1 | 102 |
-| last60d | 2026-09-30 | 1 | 103 | 4 | 31 | 2 | 384 |
-| 90d | 2026-08-31 | 3 | 164 | 4 | 46 | 2 | 678 |
-| last180d | 2026-06-02 | 6 | 359 | 4 | 99 | 2 | 1568 |
-| 360d | 2025-12-04 | 14 | 738 | 5 | 234 | 2 | 3368 |
-| last720d | 2024-12-09 | 28 | 1472 | 5 | 861 | 2 | 6460 |
+| 30d | 2026-10-31 | 0 | 45 | 5 | 9 | 1 | 124 |
+| last60d | 2026-10-01 | 1 | 107 | 6 | 30 | 2 | 406 |
+| 90d | 2026-09-01 | 2 | 169 | 6 | 45 | 2 | 700 |
+| last180d | 2026-06-03 | 6 | 364 | 6 | 99 | 2 | 1590 |
+| 360d | 2025-12-05 | 14 | 742 | 7 | 234 | 2 | 3390 |
+| last720d | 2024-12-10 | 28 | 1477 | 7 | 857 | 2 | 6458 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for freqtrade lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T06:22:11Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:02:35Z._
