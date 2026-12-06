@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 57,568 · **Forks**: 11,860 · **Open issues**: 5,692 · **Contributors**: 346
+- **Stars**: 57,594 · **Forks**: 11,863 · **Open issues**: 5,692 · **Contributors**: 346
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 39 | 3 | 6 | 0 | 137 |
-| last60d | 2026-10-06 | 2 | 99 | 4 | 29 | 0 | 419 |
-| 90d | 2026-09-06 | 3 | 167 | 4 | 42 | 1 | 713 |
-| last180d | 2026-06-08 | 6 | 356 | 4 | 98 | 1 | 1603 |
-| 360d | 2025-12-10 | 15 | 738 | 5 | 228 | 1 | 3403 |
-| last720d | 2024-12-15 | 29 | 1474 | 5 | 848 | 1 | 6420 |
+| 30d | 2026-11-06 | 1 | 39 | 3 | 6 | 0 | 104 |
+| last60d | 2026-10-07 | 2 | 98 | 4 | 28 | 0 | 338 |
+| 90d | 2026-09-07 | 3 | 158 | 4 | 42 | 1 | 664 |
+| last180d | 2026-06-09 | 6 | 355 | 4 | 97 | 1 | 1549 |
+| 360d | 2025-12-11 | 15 | 737 | 5 | 227 | 1 | 3323 |
+| last720d | 2024-12-16 | 29 | 1465 | 5 | 847 | 1 | 6413 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for freqtrade lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T06:45:26Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T06:32:15Z._
