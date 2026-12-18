@@ -14,11 +14,11 @@ x install freqtrade
 
 ## Code insight
 
-Total: **261,701** lines of code across **532** files in the top 5 languages.
+Total: **262,873** lines of code across **532** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 134,372 | 0 | 2 | 19 |
+| Json | 135,544 | 0 | 2 | 19 |
 | Python | 124,654 | 6,816 | 19,853 | 489 |
 | Jinja2 | 916 | 0 | 113 | 19 |
 | PowerShell | 395 | 18 | 65 | 2 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2026.11` (2026-11-30)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 58,013 · **Forks**: 11,948 · **Open issues**: 5,699 · **Contributors**: 348
+- **Stars**: 58,051 · **Forks**: 11,953 · **Open issues**: 5,702 · **Contributors**: 348
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 6910 · **Open PRs**: 6 · **Closed issues**: 5680 · **Open issues**: 19 · **Commits**: 33593
+- **Releases**: 120 · **Merged PRs**: 6911 · **Open PRs**: 7 · **Closed issues**: 5681 · **Open issues**: 21 · **Commits**: 33595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 35 | 3 | 7 | 1 | 169 |
-| last60d | 2026-10-18 | 2 | 94 | 3 | 20 | 1 | 371 |
-| 90d | 2026-09-18 | 3 | 160 | 3 | 40 | 2 | 698 |
-| last180d | 2026-06-20 | 6 | 354 | 3 | 93 | 2 | 1583 |
-| 360d | 2025-12-22 | 13 | 722 | 4 | 224 | 2 | 3341 |
-| last720d | 2024-12-27 | 29 | 1459 | 4 | 822 | 2 | 6350 |
+| 30d | 2026-11-18 | 1 | 36 | 4 | 8 | 3 | 172 |
+| last60d | 2026-10-19 | 2 | 87 | 4 | 21 | 3 | 374 |
+| 90d | 2026-09-19 | 3 | 161 | 4 | 40 | 4 | 701 |
+| last180d | 2026-06-21 | 6 | 355 | 4 | 93 | 4 | 1586 |
+| 360d | 2025-12-23 | 13 | 722 | 5 | 224 | 4 | 3344 |
+| last720d | 2024-12-28 | 29 | 1459 | 5 | 823 | 4 | 6348 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for freqtrade lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:07:11Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:33:42Z._
