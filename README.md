@@ -14,12 +14,12 @@ x install freqtrade
 
 ## Code insight
 
-Total: **262,955** lines of code across **532** files in the top 5 languages.
+Total: **264,762** lines of code across **532** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 135,736 | 0 | 2 | 19 |
-| Python | 124,556 | 6,824 | 19,989 | 489 |
+| Json | 137,507 | 0 | 2 | 19 |
+| Python | 124,590 | 6,825 | 19,993 | 489 |
 | Jinja2 | 916 | 0 | 113 | 19 |
 | PowerShell | 395 | 18 | 65 | 2 |
 | Svg | 351 | 0 | 0 | 3 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2026.11` (2026-11-30)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 58,267 · **Forks**: 11,997 · **Open issues**: 5,703 · **Contributors**: 348
+- **Stars**: 58,338 · **Forks**: 12,012 · **Open issues**: 5,706 · **Contributors**: 348
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 6924 · **Open PRs**: 6 · **Closed issues**: 5685 · **Open issues**: 18 · **Commits**: 33655
+- **Releases**: 120 · **Merged PRs**: 6927 · **Open PRs**: 8 · **Closed issues**: 5686 · **Open issues**: 20 · **Commits**: 33665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 41 | 3 | 11 | 0 | 207 |
-| last60d | 2026-10-25 | 2 | 93 | 3 | 20 | 0 | 378 |
-| 90d | 2026-09-25 | 3 | 157 | 3 | 40 | 1 | 709 |
-| last180d | 2026-06-27 | 6 | 356 | 3 | 97 | 1 | 1583 |
-| 360d | 2025-12-29 | 13 | 717 | 4 | 225 | 1 | 3331 |
-| last720d | 2025-01-03 | 28 | 1464 | 4 | 817 | 1 | 6354 |
+| 30d | 2026-11-25 | 1 | 44 | 5 | 10 | 2 | 219 |
+| last60d | 2026-10-26 | 2 | 88 | 5 | 21 | 2 | 390 |
+| 90d | 2026-09-26 | 3 | 160 | 5 | 41 | 3 | 721 |
+| last180d | 2026-06-28 | 6 | 358 | 5 | 98 | 3 | 1595 |
+| 360d | 2025-12-30 | 13 | 720 | 6 | 224 | 3 | 3343 |
+| last720d | 2025-01-04 | 28 | 1466 | 6 | 817 | 3 | 6353 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for freqtrade lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:24:18Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:07:05Z._
