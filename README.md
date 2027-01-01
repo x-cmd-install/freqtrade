@@ -14,7 +14,7 @@ x install freqtrade
 
 ## Code insight
 
-Total: **265,333** lines of code across **534** files in the top 5 languages.
+Total: **265,342** lines of code across **534** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2026.11` (2026-11-30)
+- **Latest**: `2026.12` (2026-12-31)
 - **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 58,582 · **Forks**: 12,058 · **Open issues**: 5,709 · **Contributors**: 351
+- **Stars**: 58,605 · **Forks**: 12,059 · **Open issues**: 5,709 · **Contributors**: 351
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 6944 · **Open PRs**: 6 · **Closed issues**: 5690 · **Open issues**: 19 · **Commits**: 33741
+- **Releases**: 121 · **Merged PRs**: 6948 · **Open PRs**: 5 · **Closed issues**: 5690 · **Open issues**: 19 · **Commits**: 33750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 52 | 3 | 13 | 1 | 267 |
-| last60d | 2026-11-01 | 1 | 98 | 3 | 23 | 1 | 416 |
-| 90d | 2026-10-02 | 2 | 158 | 3 | 43 | 2 | 732 |
-| last180d | 2026-07-04 | 5 | 354 | 3 | 97 | 2 | 1652 |
-| 360d | 2026-01-05 | 12 | 731 | 4 | 222 | 2 | 3326 |
-| last720d | 2025-01-10 | 28 | 1471 | 4 | 804 | 2 | 6362 |
+| 30d | 2026-12-02 | 1 | 56 | 2 | 13 | 1 | 278 |
+| last60d | 2026-11-02 | 2 | 95 | 2 | 23 | 1 | 427 |
+| 90d | 2026-10-03 | 3 | 161 | 2 | 43 | 2 | 743 |
+| last180d | 2026-07-05 | 6 | 358 | 2 | 97 | 2 | 1663 |
+| 360d | 2026-01-06 | 13 | 733 | 3 | 221 | 2 | 3337 |
+| last720d | 2025-01-11 | 29 | 1475 | 3 | 801 | 2 | 6369 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for freqtrade lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:34:19Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T05:54:49Z._
